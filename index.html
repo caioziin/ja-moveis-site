@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>J.A. Móveis Planejados — Há 10 anos projetando sonhos · Cabedelo/PB</title>
+<title>Móveis Planejados em Cabedelo e João Pessoa | J.A. Móveis Planejados</title>
 <meta name="description" content="Móveis planejados sob medida em Cabedelo e João Pessoa. 100% MDF, projeto 3D e montagem própria. Orçamento gratuito pelo WhatsApp.">
 <meta name="theme-color" content="#0A272E">
-<meta property="og:title" content="J.A. Móveis Planejados — Móveis sob medida em Cabedelo/PB">
+<meta property="og:title" content="J.A. Móveis Planejados — Móveis planejados em Cabedelo e João Pessoa">
 <meta property="og:description" content="10 anos projetando cozinhas, quartos e home offices sob medida. Orçamento gratuito.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jamoveisplanejado.com.br/">
@@ -25,6 +25,9 @@
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
   "name": "J.A. Móveis Planejados",
+  "legalName": "Joseph A de Oliveira LTDA",
+  "taxID": "24.361.298/0001-23",
+  "email": "japlanejadosmoveis@gmail.com",
   "description": "Móveis planejados sob medida em Cabedelo e João Pessoa. 100% MDF, projeto 3D e montagem própria.",
   "url": "https://jamoveisplanejado.com.br/",
   "logo": "https://jamoveisplanejado.com.br/assets/logo-rodape.png",
@@ -32,6 +35,8 @@
   "telephone": "+55-83-98832-0978",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "Rua Honório Patrício dos Santos, 56 - Recanto do Poço",
+    "postalCode": "58105-084",
     "addressLocality": "Cabedelo",
     "addressRegion": "PB",
     "addressCountry": "BR"
@@ -40,6 +45,7 @@
     {"@type": "City", "name": "Cabedelo"},
     {"@type": "City", "name": "João Pessoa"}
   ],
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=J.A.+M%C3%B3veis+Planejados%2C+Rua+Hon%C3%B3rio+Patr%C3%ADcio+dos+Santos%2C+56%2C+Cabedelo+-+PB",
   "sameAs": ["https://www.instagram.com/jamoveisplanejado10/"]
 }
 </script>
@@ -212,6 +218,11 @@ h3{font-family:'Inter',sans-serif;font-size:18px;font-weight:600;letter-spacing:
 .quote{background:var(--deep-2);border:1px solid var(--line-soft);border-radius:16px;padding:26px 24px;display:flex;flex-direction:column}
 .quote p{font-size:15px;flex:1}
 .stars{color:var(--gold);font-size:13px;letter-spacing:3px;margin-bottom:13px}
+.src{font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:13px}
+.g-score{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;color:var(--muted);font-size:14px}
+.g-score strong{font:600 34px/1 'Cormorant Garamond',serif;color:var(--paper)}
+.g-stars{color:var(--gold);letter-spacing:3px;font-size:14px;position:relative;
+  background:linear-gradient(90deg,var(--gold) 92%,rgba(217,180,94,.3) 92%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .by{margin-top:18px;padding-top:15px;border-top:1px solid var(--line-soft)}
 .by strong{display:block;font-size:14.5px;font-weight:600}
 .by span{font:400 11.5px 'JetBrains Mono',monospace;color:var(--muted);letter-spacing:.07em}
@@ -316,7 +327,7 @@ h3{font-family:'Inter',sans-serif;font-size:18px;font-weight:600;letter-spacing:
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 /* ===== FOOTER ===== */
-.foot{border-top:1px solid var(--line-soft);padding:50px 0 40px}
+.foot{border-top:1px solid var(--line-soft);padding:50px 0 96px}
 .foot-grid{display:grid;gap:28px}
 @media(min-width:720px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
 .foot img.lockup{width:230px;margin-bottom:16px}
@@ -324,6 +335,10 @@ h3{font-family:'Inter',sans-serif;font-size:18px;font-weight:600;letter-spacing:
 .foot-col a,.foot-col button{display:flex;align-items:center;gap:9px;text-decoration:none;font-size:15px;margin-bottom:10px;transition:color .16s}
 .foot-col a:hover,.foot-col button:hover{color:var(--gold)}
 .foot-col a svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:1.7;flex:none}
+.foot-col a.foot-addr{align-items:flex-start;line-height:1.45}
+.foot-col a.foot-addr svg{margin-top:2px}
+.foot-map{margin-top:30px;border-radius:16px;overflow:hidden;border:1px solid var(--line-soft);background:var(--deep-2);height:240px}
+.foot-map iframe{display:block;width:100%;height:100%;border:0}
 .foot-bottom{border-top:1px solid var(--line-soft);margin-top:34px;padding-top:20px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .top-link{color:var(--gold);text-decoration:none}
 button.top-link{font:inherit}
@@ -344,8 +359,9 @@ button.top-link{font:inherit}
 .story-caps{position:absolute;inset:0;pointer-events:none;max-width:var(--maxw);margin:0 auto}
 .cap{position:absolute;left:var(--pad);right:var(--pad);top:50%;transform:translateY(-50%);max-width:27rem;opacity:0;visibility:hidden}
 .cap-in{will-change:transform}
-.cap h1{font-size:clamp(38px,5.6vw,64px);margin:20px 0 18px;line-height:1.02;max-width:13ch;text-wrap:balance}
-.cap h1 em{font-style:italic;color:var(--gold)}
+.cap .cap-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:-.01em;font-size:clamp(38px,5.6vw,64px);margin:20px 0 18px;line-height:1.02;max-width:13ch;text-wrap:balance}
+h1.eyebrow{font-weight:400;line-height:1.5}
+.cap .cap-title em{font-style:italic;color:var(--gold)}
 .cap h2{font-size:clamp(32px,4.4vw,48px);margin:14px 0 14px;max-width:14ch}
 .cap p.txt{color:var(--muted);font-size:16.5px;max-width:36ch}
 .cap .lead{color:var(--muted);font-size:17px;max-width:38ch;margin-bottom:26px}
@@ -372,7 +388,7 @@ button.top-link{font:inherit}
 @media(max-width:899px){
   .story-scrim{background:linear-gradient(0deg,rgba(10,39,46,.97) 0%,rgba(10,39,46,.9) 36%,rgba(10,39,46,0) 60%)}
   .cap{top:auto;transform:none;bottom:calc(66px + env(safe-area-inset-bottom));max-width:none}
-  .cap h1{font-size:clamp(34px,9.4vw,46px);margin:14px 0 12px;max-width:14ch}
+  .cap .cap-title{font-size:clamp(34px,9.4vw,46px);margin:14px 0 12px;max-width:14ch}
   .cap h2{font-size:clamp(30px,8.4vw,40px);margin:10px 0 10px}
   .cap .lead{font-size:15.5px;margin-bottom:18px}
   .cap p.txt{font-size:15.5px}
@@ -467,8 +483,8 @@ button.top-link{font:inherit}
     <div class="story-caps">
 
       <div class="cap cap-hero" data-in="0" data-out=".052"><div class="cap-in">
-        <p class="eyebrow">Há 10 anos projetando sonhos · Cabedelo/PB</p>
-        <h1>Móveis que contam a <em>história</em> do seu lar</h1>
+        <h1 class="eyebrow">Móveis planejados em Cabedelo e João Pessoa</h1>
+        <p class="cap-title">Móveis que contam a <em>história</em> do seu lar</p>
         <p class="lead">Transformamos espaços em ambientes únicos com móveis planejados sob medida, feitos com precisão e acabamento premium.</p>
         <div class="actions">
           <button type="button" class="btn btn-gold" data-goto="orcamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20h16M6 16l2-6 8-4 2 4-8 4-4 2z"/></svg>Fazer meu orçamento</button>
@@ -553,7 +569,7 @@ button.top-link{font:inherit}
       <h2>Artesanato e precisão em cada <em>detalhe</em></h2>
     </div>
     <div>
-      <p>A J.A. Móveis Planejados nasceu da paixão por transformar espaços. Com mais de uma década de experiência, entregamos projetos personalizados que unem <b>funcionalidade, estética e durabilidade</b>.</p>
+      <p>A J.A. Móveis Planejados é uma marcenaria de móveis sob medida em Cabedelo que nasceu da paixão por transformar espaços. Com mais de uma década de experiência, entregamos projetos personalizados que unem <b>funcionalidade, estética e durabilidade</b>.</p>
       <p>Cada móvel é planejado de acordo com o seu espaço e o seu estilo de vida — do quarto à cozinha, do home office à sala de estar.</p>
       <div class="rooms">
         <span class="room">Quartos</span><span class="room">Cozinhas</span>
@@ -591,21 +607,21 @@ button.top-link{font:inherit}
 <section class="sec" id="servicos">
   <div class="shell">
     <p class="eyebrow">Nossos serviços</p>
-    <h2>O que projetamos <em>para você</em></h2>
+    <h2>Móveis planejados para <em>cada ambiente</em></h2>
     <p class="sub">Toque no ambiente que você quer planejar — ele já entra no seu orçamento.</p>
 
     <div class="cards">
       <button type="button" class="card" data-ambiente="Quarto casal">
         <span class="card-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="9.5" y1="10" x2="9.5" y2="14"/><line x1="14.5" y1="10" x2="14.5" y2="14"/></svg></span>
         <h3>Quartos planejados</h3>
-        <p>Guarda-roupas, cômodas e painéis sob medida para aproveitar cada centímetro do seu quarto com elegância.</p>
+        <p>Guarda-roupa planejado, cômodas e painéis sob medida para aproveitar cada centímetro do seu quarto com elegância.</p>
         <span class="card-add"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>Adicionar ao orçamento</span>
       </button>
 
       <button type="button" class="card" data-ambiente="Cozinha">
         <span class="card-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><line x1="12" y1="5.5" x2="12" y2="7.5"/><line x1="7" y1="17.5" x2="10" y2="17.5"/></svg></span>
         <h3>Cozinhas planejadas</h3>
-        <p>Armários superiores e inferiores, bancadas e nichos pensados para maximizar o espaço e facilitar o dia a dia.</p>
+        <p>Cozinha planejada com armários superiores e inferiores, bancadas e nichos pensados para maximizar o espaço e facilitar o dia a dia.</p>
         <span class="card-add"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>Adicionar ao orçamento</span>
       </button>
 
@@ -649,36 +665,36 @@ button.top-link{font:inherit}
 <section class="sec" id="portfolio">
   <div class="shell">
     <p class="eyebrow">Portfólio</p>
-    <h2>Projetos <em>entregues</em></h2>
-    <p class="sub">Ambientes reais, fabricados e montados pela nossa equipe. Toque numa foto para ver em tamanho grande.</p>
+    <h2>Móveis planejados <em>entregues</em></h2>
+    <p class="sub">Ambientes reais em Cabedelo e João Pessoa, fabricados e montados pela nossa equipe. Toque numa foto para ver em tamanho grande.</p>
     <div class="pf-grid" id="pfGrid">
       <button type="button" class="pf-card" data-i="0" data-full="portfolio/quarto.jpg" data-amb="Quarto casal">
-        <span class="pf-img"><img src="portfolio/quarto.jpg" width="1179" height="1535" loading="lazy" decoding="async" alt="Suíte com painel ripado no teto e na parede, cabeceira estofada e nicho iluminado"></span>
+        <span class="pf-img"><img src="portfolio/quarto.jpg" width="1179" height="1535" loading="lazy" decoding="async" alt="Suíte planejada com painel ripado no teto e na parede, cabeceira estofada e nicho iluminado"></span>
         <h3>Suíte com painel ripado</h3>
         <p>Ripado do teto ao criado-mudo, cabeceira estofada e nicho com LED.</p>
       </button>
       <button type="button" class="pf-card" data-i="1" data-full="portfolio/cozinha.jpg" data-amb="Cozinha">
-        <span class="pf-img"><img src="portfolio/cozinha.jpg" width="1179" height="1120" loading="lazy" decoding="async" alt="Cozinha com bancada americana, forro ripado, pendentes e prateleiras flutuantes"></span>
-        <h3>Cozinha com bancada americana</h3>
+        <span class="pf-img"><img src="portfolio/cozinha.jpg" width="1179" height="1120" loading="lazy" decoding="async" alt="Cozinha planejada com bancada americana, forro ripado, pendentes e prateleiras flutuantes"></span>
+        <h3>Cozinha planejada com bancada americana</h3>
         <p>Forro e painel ripados, prateleiras flutuantes com fita de LED.</p>
       </button>
       <button type="button" class="pf-card" data-i="2" data-full="portfolio/sala.jpg" data-amb="Sala / painel de TV">
-        <span class="pf-img"><img src="portfolio/sala.jpg" width="1179" height="1519" loading="lazy" decoding="async" alt="Sala integrada com rack ripado e balcão da cozinha em madeira"></span>
+        <span class="pf-img"><img src="portfolio/sala.jpg" width="1179" height="1519" loading="lazy" decoding="async" alt="Sala integrada com rack planejado ripado e balcão da cozinha em madeira"></span>
         <h3>Sala integrada</h3>
         <p>Rack ripado e balcão da cozinha no mesmo tom de madeira.</p>
       </button>
       <button type="button" class="pf-card" data-i="3" data-full="portfolio/quarto-3.jpg" data-amb="Quarto casal">
-        <span class="pf-img"><img src="portfolio/quarto-3.jpg" width="1179" height="1146" loading="lazy" decoding="async" alt="Guarda-roupa com puxadores dourados e penteadeira com espelho iluminado"></span>
+        <span class="pf-img"><img src="portfolio/quarto-3.jpg" width="1179" height="1146" loading="lazy" decoding="async" alt="Guarda-roupa planejado com puxadores dourados e penteadeira com espelho iluminado"></span>
         <h3>Guarda-roupa com penteadeira</h3>
         <p>Portas lisas com puxadores dourados e nicho iluminado com espelho.</p>
       </button>
       <button type="button" class="pf-card" data-i="4" data-full="portfolio/cozinha-2.jpg" data-amb="Cozinha">
-        <span class="pf-img"><img src="portfolio/cozinha-2.jpg" width="1179" height="1506" loading="lazy" decoding="async" alt="Cozinha em L com armários claros, nicho para micro-ondas e detalhe ripado"></span>
-        <h3>Cozinha em L</h3>
+        <span class="pf-img"><img src="portfolio/cozinha-2.jpg" width="1179" height="1506" loading="lazy" decoding="async" alt="Cozinha planejada em L com armários claros, nicho para micro-ondas e detalhe ripado"></span>
+        <h3>Cozinha planejada em L</h3>
         <p>Armários claros, nicho para micro-ondas e detalhe ripado.</p>
       </button>
       <button type="button" class="pf-card" data-i="5" data-full="portfolio/quarto-2.jpg" data-amb="Quarto casal">
-        <span class="pf-img"><img src="portfolio/quarto-2.jpg" width="1179" height="1498" loading="lazy" decoding="async" alt="Quarto de casal com cabeceira em painel de madeira, bancada com gavetas e estante vertical"></span>
+        <span class="pf-img"><img src="portfolio/quarto-2.jpg" width="1179" height="1498" loading="lazy" decoding="async" alt="Quarto de casal planejado com cabeceira em painel de madeira, bancada com gavetas e estante vertical"></span>
         <h3>Quarto de casal</h3>
         <p>Painel amadeirado na cabeceira, bancada com gavetas e estante vertical.</p>
       </button>
@@ -705,22 +721,26 @@ button.top-link{font:inherit}
   <div class="shell">
     <p class="eyebrow">Depoimentos</p>
     <h2>O que dizem nossos <em>clientes</em></h2>
+    <p class="g-score"><strong>4,6</strong><span class="g-stars" aria-hidden="true">★★★★★</span><span>no Google · 28 avaliações</span></p>
     <div class="quotes">
       <article class="quote">
-        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <p>O resultado ficou incrível! A cozinha planejada transformou completamente o apartamento. Atendimento excelente do início ao fim.</p>
-        <div class="by"><strong>Ana Paula S.</strong><span>Cozinha planejada · Cabedelo</span></div>
+        <div class="src">Avaliação no Google</div>
+        <p>O melhor da região, minha cozinha e sala ficaram muito bonitos. Recomendo, custo benefício excelente, serviço rápido e excelente pós-vendas.</p>
+        <div class="by"><strong>Rodrigo R. N.</strong><span>Cozinha e sala</span></div>
       </article>
       <article class="quote">
-        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <p>Profissionalismo e qualidade impecáveis. Meu quarto ficou muito mais organizado e bonito. Super recomendo a J.A.!</p>
-        <div class="by"><strong>Marcos R.</strong><span>Quarto planejado · João Pessoa</span></div>
+        <div class="src">Avaliação no Google</div>
+        <p>Excelência no atendimento, na pontualidade e realizações dos projetos dos móveis. Outro fator muito importante é a atenção dada no pós-venda. Trabalhos executados e entregues com pontualidade. Parabéns!</p>
+        <div class="by"><strong>Ma Socorro A.</strong><span>Cliente J.A.</span></div>
       </article>
       <article class="quote">
-        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <p>Fiz meu home office completo com eles. Prazo cumprido, acabamento perfeito e o móvel ficou exatamente como eu havia pedido.</p>
-        <div class="by"><strong>Fernanda L.</strong><span>Home Office · Cabedelo</span></div>
+        <div class="src">Avaliação no Google</div>
+        <p>Material de ótima qualidade e entrega antes do prazo planejado. Contando com a montagem dos móveis na residência.</p>
+        <div class="by"><strong>José R.</strong><span>Pontualidade · Qualidade · Profissionalismo</span></div>
       </article>
+    </div>
+    <div class="actions" style="margin-top:28px">
+      <a class="btn btn-ghost" href="https://share.google/XTn8NYM2fUZ6QJ5cO" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>Ver avaliações no Google</a>
     </div>
   </div>
 </section>
@@ -870,8 +890,10 @@ button.top-link{font:inherit}
           <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20.5l1.8-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg>(83) 98832-0978</a>
         <a href="https://www.instagram.com/jamoveisplanejado10/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></svg>@jamoveisplanejado10</a>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=J.A.+M%C3%B3veis+Planejados%2C+Cabedelo%2C+PB" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Cabedelo / PB</a>
+        <a href="mailto:japlanejadosmoveis@gmail.com">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>japlanejadosmoveis@gmail.com</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=J.A.+M%C3%B3veis+Planejados%2C+Rua+Hon%C3%B3rio+Patr%C3%ADcio+dos+Santos%2C+56%2C+Cabedelo+-+PB" target="_blank" rel="noopener" class="foot-addr">
+          <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Rua Honório Patrício dos Santos, 56<br>Recanto do Poço, Cabedelo/PB<br>CEP 58105-084</span></a>
       </div>
       <div class="foot-col">
         <h4>Navegar</h4>
@@ -883,8 +905,11 @@ button.top-link{font:inherit}
         <button type="button" class="linkish" data-goto="orcamento">Orçamento</button>
       </div>
     </div>
+    <div class="foot-map">
+      <iframe src="https://www.google.com/maps?q=J.A.+M%C3%B3veis+Planejados,+Rua+Hon%C3%B3rio+Patr%C3%ADcio+dos+Santos,+56,+Recanto+do+Po%C3%A7o,+Cabedelo+-+PB,+58105-084&amp;output=embed" title="Mapa: J.A. Móveis Planejados em Cabedelo/PB" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
     <div class="foot-bottom">
-      <span>© 2026 J.A. Móveis Planejados · Cabedelo, PB</span>
+      <span>© 2026 J.A. Móveis Planejados · Joseph A de Oliveira LTDA · CNPJ 24.361.298/0001-23</span>
       <button type="button" class="top-link linkish" data-goto="topo">Voltar ao topo ↑</button>
     </div>
   </div>
@@ -1020,15 +1045,21 @@ button.top-link{font:inherit}
   },true);
 
   /* --- barra e botão flutuante --- */
-  var bar=$('bar'), fl=$('float');
+  var bar=$('bar'), fl=$('float'), naForm=false, noRodape=false;
   setTimeout(function(){fl.classList.add('show')},1200);
+  function barra(){
+    var on=naForm&&!noRodape;
+    bar.classList.toggle('show',on);
+    fl.classList.toggle('hide',on);
+  }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){
-      es.forEach(function(en){
-        bar.classList.toggle('show',en.isIntersecting);
-        fl.classList.toggle('hide',en.isIntersecting);
-      });
+      naForm=es[es.length-1].isIntersecting; barra();
     },{rootMargin:'-8% 0px -25% 0px'}).observe($('orcamento'));
+    /* some quando o rodapé passa da metade da tela, para não cobrir o mapa e os contatos */
+    new IntersectionObserver(function(es){
+      noRodape=es[es.length-1].isIntersecting; barra();
+    },{rootMargin:'0px 0px -50% 0px'}).observe(document.querySelector('.foot'));
   } else bar.classList.add('show');
 
   update();

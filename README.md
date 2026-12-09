@@ -203,7 +203,22 @@ O visualizador em tela cheia e o contador se ajustam sozinhos.
 
 ### Atualizar depoimentos
 
-Cada depoimento é um `<article class="quote">` na seção `#depoimentos`. Duplique o bloco para adicionar; o layout se ajusta sozinho.
+Os depoimentos são avaliações reais do Perfil da Empresa no Google. Cada um é um `<article class="quote">` na seção `#depoimentos`: o texto fica no `<p>` e o nome no `<strong>`, com primeiro nome e iniciais. Ao trocar, copie o texto do Google sem mudar as palavras, só acertando acentos e espaços.
+
+A nota geral (`<p class="g-score">`) está escrita à mão: **4,6 com 28 avaliações** em dezembro de 2026. Atualize quando o número mudar no Google. Se a nota mudar, ajuste também o preenchimento das estrelas em `.g-stars`: `92%` corresponde a 4,6 de 5 (nota ÷ 5).
+
+O layout mostra 3 depoimentos lado a lado no desktop. Para 6, duplique os blocos e o layout se ajusta.
+
+### Atualizar endereço, e-mail e CNPJ
+
+Os dados da empresa aparecem em dois lugares do `index.html`:
+
+1. **Rodapé** — e-mail e endereço na coluna "Contato", o mapa logo abaixo (`<div class="foot-map">`) e a razão social com o CNPJ na última linha.
+2. **Bloco JSON-LD no `<head>`** — campos `legalName`, `taxID`, `email`, `address` e `hasMap`, que o Google lê.
+
+Se o endereço mudar, troque também o endereço dentro do `src` do mapa e do link do Google Maps.
+
+O botão "Ver avaliações no Google", abaixo dos depoimentos, aponta para o link de compartilhamento do Perfil da Empresa no Google.
 
 ### Editar a garantia e o FAQ
 
@@ -221,6 +236,7 @@ Substitua os arquivos em `assets/` mantendo os nomes. Se as proporções mudarem
 
 ## SEO
 
+- **Palavras-chave principais:** "móveis planejados" + "Cabedelo" e "João Pessoa". Estão no `<title>`, no `<h1>` (a linha pequena dourada acima do slogan, "Móveis planejados em Cabedelo e João Pessoa") e nos subtítulos de Serviços e Portfólio. O slogan "Móveis que contam a história do seu lar" é um `<p class="cap-title">`, só visual. Termos secundários: "marcenaria", "cozinha planejada", "guarda-roupa planejado", "sob medida".
 - `<title>`, `description` e Open Graph completos. A imagem de compartilhamento (`og:image`) é `portfolio/cozinha.jpg`: é ela que aparece quando o link é enviado no WhatsApp ou no Instagram.
 - `<link rel="canonical">` apontando para o domínio próprio.
 - Dados estruturados `HomeAndConstructionBusiness` (JSON-LD) com nome, telefone, cidade, área atendida e Instagram.
@@ -286,5 +302,6 @@ Não é software livre e não está licenciado para reutilização.
 
 ---
 
-**J.A. Móveis Planejados** · Cabedelo, PB
-WhatsApp (83) 98832-0978 · [@jamoveisplanejado10](https://www.instagram.com/jamoveisplanejado10/)
+**J.A. Móveis Planejados** · Joseph A de Oliveira LTDA · CNPJ 24.361.298/0001-23
+Rua Honório Patrício dos Santos, 56 – Recanto do Poço, Cabedelo/PB – CEP 58105-084
+WhatsApp (83) 98832-0978 · japlanejadosmoveis@gmail.com · [@jamoveisplanejado10](https://www.instagram.com/jamoveisplanejado10/)
