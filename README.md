@@ -36,8 +36,9 @@ O site é composto por estas seções, em fluxo único:
 | 5 | Processo | As cinco etapas, do contato à montagem |
 | 6 | Portfólio | Fotos de projetos entregues, com visualização em tela cheia |
 | 7 | Depoimentos | Prova social |
-| 8 | Orçamento | Formulário de qualificação em quatro perguntas |
-| 9 | Rodapé | Contatos e navegação |
+| 8 | Garantia e dúvidas | Cartão de garantia e perguntas frequentes |
+| 9 | Orçamento | Formulário de qualificação em quatro perguntas |
+| 10 | Rodapé | Contatos e navegação |
 
 Elementos fixos: cabeçalho com a marca, botão flutuante do WhatsApp e barra de progresso em formato de trena, que aparece quando o formulário entra na tela.
 
@@ -81,6 +82,7 @@ Referência das principais âncoras internas do `index.html`:
 | `processo` | Processo |
 | `portfolio` | Portfólio |
 | `depoimentos` | Depoimentos |
+| `duvidas` | Garantia e dúvidas |
 | `orcamento` | Formulário |
 
 A navegação interna usa `<button data-goto="id">`, não links `<a href="#id">`. Isso evita que visualizadores embutidos e webviews interceptem o clique e tentem abrir o endereço em vez de rolar a página.
@@ -165,7 +167,7 @@ O Vercel detecta o commit e republica sozinho.
 
 ### Trocar o número do WhatsApp
 
-O número aparece **7 vezes** no `index.html`: na variável `FONE` do formulário e em seis links (cabeçalho, final da abertura 3D, "Começar pela etapa 1", "Fale direto no WhatsApp", rodapé e botão flutuante). Use "substituir tudo" do editor (no GitHub, aperte `.` no repositório para abrir o editor completo) trocando `5583988320978` pelo número novo, no formato 55 + DDD + número, só dígitos.
+O número aparece **8 vezes** no `index.html`: na variável `FONE` do formulário e em sete links (cabeçalho, final da abertura 3D, "Começar pela etapa 1", "Pergunte no WhatsApp" do FAQ, "Fale direto no WhatsApp", rodapé e botão flutuante). Use "substituir tudo" do editor (no GitHub, aperte `.` no repositório para abrir o editor completo) trocando `5583988320978` pelo número novo, no formato 55 + DDD + número, só dígitos.
 
 Depois, atualize também o `telephone` no bloco JSON-LD do `<head>` e o número exibido no rodapé, `(83) 98832-0978`.
 
@@ -202,6 +204,14 @@ O visualizador em tela cheia e o contador se ajustam sozinhos.
 ### Atualizar depoimentos
 
 Cada depoimento é um `<article class="quote">` na seção `#depoimentos`. Duplique o bloco para adicionar; o layout se ajusta sozinho.
+
+### Editar a garantia e o FAQ
+
+Ficam na seção `#duvidas`. O cartão de garantia é o `<div class="warranty">`: troque o número em `<strong>` e o texto logo abaixo. Se a garantia mudar, atualize também a resposta "Como funciona a garantia?".
+
+Cada pergunta do FAQ é um bloco `<details>`: a pergunta fica no `<h3>` e a resposta no `<p class="ans">`. Duplique um bloco inteiro para adicionar uma pergunta, ou apague para remover.
+
+Respostas atuais que dependem de informação da empresa: garantia de 1 ano, prazo de 15 a 30 dias após aprovar o projeto, pagamento por Pix, dinheiro, cartão parcelado ou entrada + parcelas, e atendimento em Cabedelo e João Pessoa.
 
 ### Trocar as imagens da marca
 

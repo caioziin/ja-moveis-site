@@ -216,6 +216,31 @@ h3{font-family:'Inter',sans-serif;font-size:18px;font-weight:600;letter-spacing:
 .by strong{display:block;font-size:14.5px;font-weight:600}
 .by span{font:400 11.5px 'JetBrains Mono',monospace;color:var(--muted);letter-spacing:.07em}
 
+/* ===== GARANTIA & DÚVIDAS ===== */
+.faq-wrap{display:grid;gap:40px}
+@media(min-width:900px){.faq-wrap{grid-template-columns:5fr 7fr;gap:56px;align-items:start}.faq-side{position:sticky;top:100px}}
+.warranty{margin-top:30px;background:var(--deep-2);border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.warranty-n{display:flex;align-items:baseline;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line-soft)}
+.warranty-n strong{font:600 clamp(46px,6vw,58px)/1 'Cormorant Garamond',serif;color:var(--gold)}
+.warranty-n span{font:500 11px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.warranty>p{color:var(--paper);font-size:15px;margin:16px 0 18px}
+.warranty ul{list-style:none;display:grid;gap:10px}
+.warranty li{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14.5px}
+.warranty li svg{width:16px;height:16px;flex:none;stroke:var(--gold);fill:none;stroke-width:2.4}
+.faq{border-top:1px solid var(--line-soft)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{font-size:16.5px;transition:color .16s}
+.faq summary:hover h3{color:var(--gold-lt)}
+.faq .pm{width:30px;height:30px;flex:none;display:grid;place-items:center;border:1px solid var(--line);border-radius:999px;color:var(--gold);transition:transform .2s,background .2s,color .2s}
+.faq .pm svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
+.faq details[open] .pm{transform:rotate(45deg);background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.faq .ans{padding:0 48px 22px 0;color:var(--muted);font-size:15px}
+@media(max-width:520px){.faq .ans{padding-right:0}}
+.faq-more{margin-top:24px;font-size:14px;color:var(--muted)}
+.faq-more a{color:var(--gold);font-weight:600}
+
 /* ===== ORÇAMENTO ===== */
 #orcamento{background:var(--deep-2);border-top:1px solid var(--line)}
 .form-wrap{max-width:680px;margin:0 auto}
@@ -700,6 +725,68 @@ button.top-link{font:inherit}
   </div>
 </section>
 
+<!-- ===== GARANTIA & DÚVIDAS ===== -->
+<section class="sec" id="duvidas">
+  <div class="shell faq-wrap">
+    <div class="faq-side">
+      <p class="eyebrow">Garantia e dúvidas</p>
+      <h2>O que você precisa saber <em>antes de fechar</em></h2>
+      <p class="sub">Preço, prazo, pagamento e garantia, respondidos sem rodeio.</p>
+      <div class="warranty">
+        <div class="warranty-n"><strong>1 ano</strong><span>de garantia</span></div>
+        <p>Contra defeitos de fabricação e de montagem, contado a partir da entrega.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><polyline points="4 12 9 17 20 6"/></svg>Móveis 100% MDF</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="4 12 9 17 20 6"/></svg>Montagem feita pela nossa equipe</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="4 12 9 17 20 6"/></svg>Visita e projeto 3D gratuitos</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <div class="faq">
+        <details>
+          <summary><h3>Quanto custa um móvel planejado?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Depende das medidas do ambiente, do acabamento e dos detalhes, como ripados, iluminação em LED e ferragens. Por isso o orçamento começa pela visita de medição, que é gratuita. Depois você recebe o projeto 3D junto com o valor.</p>
+        </details>
+        <details>
+          <summary><h3>A visita e o projeto 3D são cobrados?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Não. A visita de medição e o projeto 3D são gratuitos e sem compromisso. Você só decide fechar depois de ver o móvel pronto na tela.</p>
+        </details>
+        <details>
+          <summary><h3>Quanto tempo leva até a montagem?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Em geral, de 15 a 30 dias depois que você aprova o projeto 3D. O prazo exato do seu projeto vem junto com o orçamento.</p>
+        </details>
+        <details>
+          <summary><h3>Quais as formas de pagamento?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Pix, dinheiro, cartão de crédito parcelado ou entrada mais parcelas. As condições de cada projeto são combinadas no orçamento.</p>
+        </details>
+        <details>
+          <summary><h3>Qual material vocês usam?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Trabalhamos com material 100% MDF, ferragens reforçadas e acabamento premium. O acabamento de cada peça, como cor, textura e puxadores, é escolhido com você no projeto.</p>
+        </details>
+        <details>
+          <summary><h3>Como funciona a garantia?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Os móveis têm 1 ano de garantia contra defeitos de fabricação e de montagem, contado a partir da entrega. Se notar qualquer problema, é só chamar a gente no WhatsApp.</p>
+        </details>
+        <details>
+          <summary><h3>Posso alterar o projeto depois de ver o 3D?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Pode. Você ajusta o que quiser, quantas vezes precisar, antes de o projeto ir para a produção.</p>
+        </details>
+        <details>
+          <summary><h3>Meu imóvel está em obra ou na planta. Já dá para começar?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Dá. O projeto pode começar pela planta do imóvel, e a medição final é feita quando o ambiente estiver pronto. Assim o móvel encaixa certinho.</p>
+        </details>
+        <details>
+          <summary><h3>Quais cidades vocês atendem?</h3><span class="pm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <p class="ans">Cabedelo e João Pessoa. Se você é de outra cidade da região, chame no WhatsApp para a gente verificar.</p>
+        </details>
+      </div>
+      <p class="faq-more">Ficou outra dúvida? <a href="https://wa.me/5583988320978?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20m%C3%B3veis%20planejados." target="_blank" rel="noopener">Pergunte no WhatsApp</a></p>
+    </div>
+  </div>
+</section>
+
 <!-- ===== ORÇAMENTO ===== -->
 <section class="sec" id="orcamento">
   <div class="shell form-wrap">
@@ -792,6 +879,7 @@ button.top-link{font:inherit}
         <button type="button" class="linkish" data-goto="processo">Processo</button>
       <button type="button" class="linkish" data-goto="portfolio">Projetos</button>
         <button type="button" class="linkish" data-goto="depoimentos">Depoimentos</button>
+        <button type="button" class="linkish" data-goto="duvidas">Garantia e dúvidas</button>
         <button type="button" class="linkish" data-goto="orcamento">Orçamento</button>
       </div>
     </div>
