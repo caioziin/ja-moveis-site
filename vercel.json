@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "ja-moveis-planejados.vercel.app" }],
+      "destination": "https://jamoveisplanejado.com.br/:path*",
+      "permanent": true
+    }
+  ]
+}
