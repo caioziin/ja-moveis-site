@@ -1089,7 +1089,7 @@ document.addEventListener('DOMContentLoaded',function(){
   }catch(e){fail();return}
 
   var small=Math.min(window.innerWidth,window.innerHeight)<700;
-  R.setPixelRatio(Math.min(window.devicePixelRatio||1,small?1.75:2));
+  R.setPixelRatio(Math.min(window.devicePixelRatio||1,small?1.5:2));
   R.outputEncoding=T.sRGBEncoding;
   R.toneMapping=T.ACESFilmicToneMapping;
   R.toneMappingExposure=.95;
@@ -1674,8 +1674,33 @@ document.addEventListener('DOMContentLoaded',function(){
     updateParts(cur);camAt(cur);
     R.render(S,cam);
   }
+  /* Pré-aquecimento: prepara na placa de vídeo todos os materiais e sombras logo após
+     carregar, em pedaços pequenos e nos momentos ociosos. Sem isso, cada tipo de móvel
+     novo travava a rolagem por até 1 s na primeira vez em que aparecia. */
+  function warmUp(){
+    var gl=R.getContext();
+    if(gl.getExtension('KHR_parallel_shader_compile')) R.debug.checkShaderErrors=false;
+    var later=window.requestIdleCallback?function(f){requestIdleCallback(f,{timeout:300})}:function(f){setTimeout(f,50)};
+    var objs=[];S.traverse(function(o){if(o.material)objs.push(o)});
+    var i=0, CH=30;
+    function step(){
+      if(i<objs.length){
+        var off=[];
+        objs.forEach(function(o,j){if(j<i||j>=i+CH){off.push([o,o.material]);o.material=null}});
+        try{R.compile(S,cam)}finally{off.forEach(function(x){x[0].material=x[1]})}
+        i+=CH;later(step);return;
+      }
+      // última etapa: sombras e texturas (um quadro com tudo visível, desfeito na hora)
+      var keep=objs.map(function(o){var v=[o.visible,o.material.visible,o.frustumCulled];o.visible=o.material.visible=true;o.frustumCulled=false;return v});
+      R.render(S,cam);
+      objs.forEach(function(o,j){o.visible=keep[j][0];o.material.visible=keep[j][1];o.frustumCulled=keep[j][2]});
+      R.render(S,cam);
+    }
+    later(step);
+  }
   resize();readScroll();
   requestAnimationFrame(frame);
+  setTimeout(warmUp,400);
 });
 </script>
 <script>
